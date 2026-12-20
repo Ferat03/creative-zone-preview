@@ -1,64 +1,53 @@
-const copy={
-sq:{work:'Projektet',services:'Shërbimet',process:'Si punojmë',contact:'Kontakti',start:'Nis një projekt',line:'Dizajn që',second:'bie',em:'në sy.',intro:'Nga logoja te automjetet dhe veshjet e punës. Krijojmë një pamje që klientët tuaj e njohin kudo.',quote:'Kërko ofertë',view:'Shih projektet',years:'vite përvojë në dizajn dhe printim',clients:'kompani të markuara në Evropë',deliver:'Dërgesa në gjithë Evropën me DHL',concept:'Koncepte vizuale',workTitle:'Marka në veprim.',actual:'Portofoli i studios',serviceTitle:'Çfarë ju duhet?',catalog:'Shfleto katalogun',path:'Nga ideja te porosia.',talk:'E nisim bashkë?',note:'Propozim dizajni · Imazhe ilustruese',similar:'Dua diçka të ngjashme',
-names:['Logo dhe identitet vizual','Reklama për automjete','Veshje pune','Banerë për skele','Faqe interneti','Produkte promocionale'],
-descriptions:['Një logo që lexohet po aq mirë në një vizitkartë sa në një tabelë të madhe. Përcaktojmë ngjyrat, shkronjat dhe përdorimin e tyre në materialet tuaja.','Përshtatim shkrimin dhe grafikën me formën e automjetit. Na dërgoni modelin dhe një fotografi të tij kur të na shkruani.','Bluza, polo dhe xhaketa me logon tuaj. Tregoni sa persona ka ekipi dhe çfarë masash ju duhen.','Përdorni skelat për të prezantuar kompaninë gjatë punimeve. Për ofertë na duhen përmasat dhe një foto e vendit.','Paraqitni shërbimet, punët e kryera dhe mënyrat e kontaktit në një faqe që lexohet lehtë edhe në telefon.','Vizitkarta, zarfe, materiale zyre dhe dhurata me logon tuaj. Na tregoni sasinë dhe ku do t’i përdorni.'],
-steps:[['Na tregoni idenë','Zgjidhni çfarë ju duhet dhe na dërgoni një përshkrim të shkurtër në WhatsApp.'],['Shihni dizajnin','Shqyrtoni propozimin dhe ofertën. E përshtatim dizajnin me komentet tuaja para prodhimit.'],['Merrni porosinë','Për produktet e printuara, ju dërgojmë foto ose video para pagesës. Pas pagesës, porosia niset me DHL.']],
-pick:'Zgjidhni një ose disa shërbime. Mund ta ndryshoni mesazhin në WhatsApp para se ta dërgoni.',detail:'Detajet e projektit (opsionale)',placeholder:'P.sh. 20 bluza të zeza me logo, dërgesa në Berlin',message:'Mesazhi juaj',greet:'Përshëndetje! Do të doja një ofertë',for:'për',send:'Vazhdo në WhatsApp',email:'Shkruaj me email'},
-en:{work:'Projects',services:'Services',process:'How it works',contact:'Contact',start:'Start a project',line:'Design that',second:'stands',em:'out.',intro:'From your logo to your vans and workwear, we create a look your customers recognise anywhere.',quote:'Get a quote',view:'See projects',years:'years in design and print',clients:'businesses branded across Europe',deliver:'Delivery across Europe with DHL',concept:'Design concepts',workTitle:'Brands at work.',actual:'Studio portfolio',serviceTitle:'What do you need?',catalog:'Browse the catalogue',path:'From idea to delivery.',talk:'Let’s get started.',note:'Design proposal · Illustrative images',similar:'Request a similar design',
-names:['Logo and visual identity','Vehicle graphics','Workwear','Scaffold banners','Web design','Promotional products'],
-descriptions:['A logo that reads just as clearly on a business card as on a sign. We define colours, type and how to use them across your materials.','We fit the lettering and graphics to the shape of your vehicle. Share the model and a photo when you get in touch.','T-shirts, polos and jackets with your logo. Tell us your team size and which sizes you need.','Let passers-by see who is behind the work. Send the banner dimensions and a photo of the site for a quote.','Show your services, recent projects and contact details in a layout that’s easy to read on a phone.','Business cards, envelopes, office supplies and gifts with your logo. Tell us how many you need and how you’ll use them.'],
-steps:[['Share your idea','Choose the services you need and send a short description on WhatsApp.'],['Review the design','Look over the proposal and quote. We’ll adjust the design with your feedback before production.'],['Receive your order','For printed products, we share photos or video before payment. Once paid, your order ships with DHL.']],
-pick:'Choose one or more services. You can edit the message in WhatsApp before sending.',detail:'Project details (optional)',placeholder:'For example, 20 black T-shirts with a logo, delivered to Berlin',message:'Your message',greet:'Hello! I’d like a quote',for:'for',send:'Continue to WhatsApp',email:'Use email instead'},
-de:{work:'Projekte',services:'Leistungen',process:'Ablauf',contact:'Kontakt',start:'Projekt starten',line:'Design, das',second:'',em:'auffällt.',intro:'Vom Logo über den Firmenwagen bis zur Arbeitskleidung. Wir gestalten einen Auftritt, den Ihre Kunden überall wiedererkennen.',quote:'Angebot anfragen',view:'Projekte ansehen',years:'Jahre Erfahrung in Design und Druck',clients:'Unternehmen in Europa betreut',deliver:'Europaweiter Versand mit DHL',concept:'Designkonzepte',workTitle:'Marken im Einsatz.',actual:'Zum Studioportfolio',serviceTitle:'Was brauchen Sie?',catalog:'Zum Katalog',path:'Von der Idee zur Lieferung.',talk:'Legen wir los?',note:'Designvorschlag · Beispielbilder',similar:'Ähnliches Design anfragen',
-names:['Logo und Markenauftritt','Fahrzeugbeschriftung','Arbeitskleidung','Gerüstbanner','Webdesign','Werbeartikel'],
-descriptions:['Ein Logo, das auf der Visitenkarte genauso gut lesbar ist wie auf einem Schild. Wir legen Farben, Schriften und ihre Anwendung fest.','Wir passen die Gestaltung an die Form Ihres Fahrzeugs an. Schicken Sie uns das Modell und ein Foto.','T-Shirts, Polos und Jacken mit Ihrem Logo. Teilen Sie uns Stückzahl und Größen mit.','Zeigen Sie auf der Baustelle, wer hinter dem Projekt steht. Für ein Angebot benötigen wir die Maße und ein Foto des Standorts.','Präsentieren Sie Ihre Leistungen, Referenzen und Kontaktdaten übersichtlich auf dem Smartphone und am Computer.','Visitenkarten, Umschläge, Bürobedarf und Geschenke mit Ihrem Logo. Nennen Sie uns die Stückzahl und den Einsatzzweck.'],
-steps:[['Idee beschreiben','Wählen Sie die gewünschten Leistungen und schicken Sie uns eine kurze Nachricht per WhatsApp.'],['Entwurf prüfen','Sie erhalten einen Entwurf und ein Angebot. Vor der Produktion passen wir das Design nach Ihren Wünschen an.'],['Bestellung erhalten','Bei Druckprodukten erhalten Sie vor der Zahlung Fotos oder Videos. Nach Zahlungseingang versenden wir die Ware per DHL.']],
-pick:'Wählen Sie eine oder mehrere Leistungen. Sie können die Nachricht in WhatsApp vor dem Versand bearbeiten.',detail:'Projektdetails (optional)',placeholder:'Zum Beispiel 20 schwarze T-Shirts mit Logo, Lieferung nach Berlin',message:'Ihre Nachricht',greet:'Hallo! Ich hätte gerne ein Angebot',for:'für',send:'Weiter zu WhatsApp',email:'Per E-Mail anfragen'}
-};
-const $=id=>document.getElementById(id), selected=new Set();
-const works=[['fleet','LIKI',1],['team','DND',2],['sign','I&M Maler',3],['web','',4],['print','',5],['vanprint','MEKSHI',1]];
-Object.assign(copy.sq,{home:'Ballina',about:'Rreth nesh',choose:'Zgjidhni gjuhën',customers:'Klientët',catalogue:'Katalogu',contact:'Kontakto',work:'Punët tona',line:'Dizajne',second:'kreative',em:'për biznese',intro:'Nga logoja te uniformat, automjetet dhe banerët për skele. E bëjmë biznesin tuaj të dallueshëm kudo që punoni.',view:'Shih punët tona',clients:'kompani në tregun evropian',concept:'Print & Creative Zone',workTitle:'Punët tona',actual:'Të gjitha punët',note:'Propozim për ridizajn',names:['Logo dhe identitet vizual','Reklama për automjete','Veshje pune','Banerë për skele','Web dizajn','Produkte promocionale']});
-Object.assign(copy.en,{home:'Home',about:'About us',choose:'Language',customers:'Clients',catalogue:'Catalogue',work:'Our work',line:'Creative',second:'design',em:'for businesses',view:'See our work',concept:'Print & Creative Zone',workTitle:'Our work',actual:'Full portfolio',note:'Website redesign proposal'});
-Object.assign(copy.de,{home:'Start',about:'Über uns',choose:'Sprache',customers:'Kunden',catalogue:'Katalog',work:'Referenzen',line:'Kreatives',second:'Design',em:'für Firmen',concept:'Print & Creative Zone',workTitle:'Unsere Projekte',actual:'Alle Projekte',note:'Website-Entwurf'});
-let t,piece,lang='sq';
-function render(){
- t=copy[lang];document.documentElement.lang=lang;
- document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
- document.querySelectorAll('[data-k]').forEach(n=>n.textContent=t[n.dataset.k]);
- $('notes').placeholder=t.placeholder;
- $('showcase').innerHTML=works.map(([file,name,k],i)=>'<button class="example" data-item="'+i+'"><span class="photo"><img loading="lazy" src="'+file+'.webp" alt=""></span><span class="caption"><strong>'+t.names[k]+'</strong><span>'+name+'</span></span></button>').join('');
- $('list').innerHTML=t.names.map((s,i)=>'<details name="svc"><summary>'+s+'</summary><p>'+t.descriptions[i]+'</p><button class="lineLink" data-service="'+i+'">'+t.quote+'</button></details>').join('');
- $('steps').innerHTML=t.steps.map(([name,desc],i)=>'<article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+['M3 4h18v13H9l-6 4zM7 9h10M7 13h6','M13 5H4v16h16v-9M9 15l4-1 9-9-3-3-9 9zM16 5l3 3','M2 7l10-5 10 5v11l-10 5-10-5zM2 7l10 5 10-5M12 12v11M7 4.5l10 5v4'][i]+'"/></svg><h3>'+name+'</h3><p>'+desc+'</p></article>').join('');
- $('options').innerHTML=t.names.map((s,i)=>'<button data-toggle="'+i+'" aria-pressed="'+selected.has(i)+'">'+s+'</button>').join('');
- update()
-}
-function update(){
- let msg=t.greet+(selected.size?' '+t.for+' '+[...selected].map(i=>t.names[i]).join(', '):'')+'.';
- if($('notes').value.trim())msg+='\n'+$('notes').value.trim();
- $('preview').textContent=msg;
- $('send').href='https://wa.me/38349330042?text='+encodeURIComponent(msg);
- $('mail').href='mailto:info@printcreativezone.com?subject='+encodeURIComponent(t.quote)+'&body='+encodeURIComponent(msg.replace(/\n/g,'\r\n'))
-}
-function start(s){
- if(s!==undefined){selected.add(s);$('options').children[s].setAttribute('aria-pressed','true')}
- update();$('brief').showModal();$('brief').scrollTop=0
-}
-function menu(open){$('menu').setAttribute('aria-expanded',open);$('nav').classList.toggle('expanded',open)}
-document.addEventListener('click',e=>{
- let b=e.target.closest('button');
- if(b===$('menu'))return menu(!$('nav').classList.contains('expanded'));
- menu(false);
- if(e.target.tagName==='DIALOG'){let r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close()}
- if(!b)return;
- if(b.dataset.l){lang=b.dataset.l;render();return}
- if(b.matches('.close'))b.closest('dialog').close();
- if(b.hasAttribute('data-start'))start();
- if(b.hasAttribute('data-service'))start(+b.dataset.service);
- if(b.hasAttribute('data-toggle')){let i=+b.dataset.toggle;selected.has(i)?selected.delete(i):selected.add(i);b.setAttribute('aria-pressed',selected.has(i));update()}
- if(b.hasAttribute('data-item')){
-  piece=works[+b.dataset.item];$('piece').textContent=[piece[1],t.names[piece[2]]].filter(Boolean).join(' · ');$('large').src=piece[0]+'.webp';$('viewer').showModal()
- }
- if(b.id==='want'){$('viewer').close();start(piece[2])}
-});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
-$('notes').oninput=update;render();
+const $=id=>document.getElementById(id);
+const keys='work services studio contact eyebrow quote see trust portfolio full choose chooseText catalog years about closing start note similar pick details placeholder send email greet all vehicle clothing print digital'.split(' ');
+const words={
+sq:[
+'Punët tona|Shërbimet|Studio|Kontakt|Dizajn grafik dhe printim|Kërko ofertë|Shih punët tona|kompani në Evropë|Projekte të zgjedhura|Shih gjithë portofolin|Çfarë ju duhet?|Zgjidhni shërbimet për biznesin tuaj. Mund t’i përfshini të gjitha në një kërkesë.|Katalogu|15+ vite përvojë.|Në studion tonë, logoja juaj provohet në çdo përmasë. Nga një vizitkartë në dorë te një baner që shihet nga ana tjetër e rrugës.|E nisim bashkë?|Nis një projekt|Propozim për ridizajn · Pamjet hyrëse janë koncepte.|Kërko diçka të ngjashme|Zgjidhni shërbimet dhe kontrolloni mesazhin para se ta dërgoni.|Detajet e projektit|P.sh. dy furgonë të bardhë, një logo ekzistuese, dërgesa në Berlin|Vazhdo në WhatsApp|Dërgo me email|Përshëndetje! Do të doja një ofertë.|Të gjitha|Automjete|Veshje pune|Printime|Web',
+'Marka juaj|në lëvizje.|Kthejeni çdo udhëtim në reklamë. Dizajnojmë grafikën sipas formës së automjetit tuaj, nga një furgon te e gjithë flota.',
+'Ekipi juaj,|një identitet.|Nga bluzat tek xhaketat e punës, logoja juaj e bën ekipin të dallueshëm që në takimin e parë.',
+'Emri juaj|në çdo detaj.|Vizitkarta, dosje dhe materiale promocionale që klientët i marrin me vete pas takimit.',
+'Reklama për automjete|Veshje pune|Produkte promocionale|Logo dhe identitet vizual|Banerë për skele|Web dizajn',
+'Si nis projekti?|Na shkruani në WhatsApp ose me email. Tregoni çfarë ju duhet, sasinë dhe afatin që keni në mendje.|A e shoh dizajnin para prodhimit?|Po. Ju paraqesim propozimin dhe ofertën. Përshtatim dizajnin sipas komenteve tuaja para se të nisë prodhimi.|A dërgoni në Evropë?|Po, dërgojmë me DHL. Na tregoni qytetin dhe shtetin që të konfirmojmë afatin dhe koston.'],
+en:[
+'Our work|Services|Studio|Contact|Graphic design and print|Get a quote|Explore our work|companies across Europe|Selected projects|View full portfolio|What do you need?|Pick the services you need. Combine them in one request for your business.|Catalogue|15+ years in print.|We look at your logo at every scale, from a business card held in your hand to a banner seen from across the street.|Let’s make it happen.|Start a project|Redesign proposal · Opening visuals are concepts.|Request a similar project|Select services and review your message before sending.|Project details|For example, two white vans, existing logo, delivery to Berlin|Continue to WhatsApp|Send by email|Hello! I’d like a quote.|All|Vehicles|Workwear|Print|Web',
+'Your brand|in motion.|Make every journey an ad for your business. We design graphics around the shape of your vehicles, from a single van to an entire fleet.',
+'One team.|One identity.|From everyday tees to work jackets, your logo makes your team easy to recognise at a first meeting.',
+'Every detail|in print.|Give your clients something to take with them. Business cards, folders and promotional materials that feel like your brand.',
+'Vehicle graphics|Workwear|Promotional products|Logo and visual identity|Scaffold banners|Web design',
+'How do we start?|Send us a WhatsApp message or email with what you need, an approximate quantity and your deadline.|Can I review the design first?|Yes. We share a design proposal and quote, then adjust the artwork with your feedback before production.|Do you ship across Europe?|Yes, with DHL. Share your city and country so we can confirm costs and timing.'],
+de:[
+'Projekte|Leistungen|Studio|Kontakt|Grafikdesign und Druck|Angebot anfragen|Projekte ansehen|Firmen in Europa|Ausgewählte Projekte|Alle Projekte|Was brauchen Sie?|Wählen Sie die gewünschten Leistungen für eine gemeinsame Anfrage.|Katalog|15+ Jahre Erfahrung.|Wir betrachten Ihr Logo in jeder Größe. Auf der Visitenkarte in Ihrer Hand und auf einem Banner, das man von der anderen Straßenseite sieht.|Legen wir los?|Projekt starten|Designvorschlag · Titelbilder sind Entwürfe.|Ähnliches anfragen|Wählen Sie Leistungen und prüfen Sie Ihre Nachricht vor dem Versand.|Projektdetails|Zum Beispiel zwei weiße Transporter, Logo vorhanden, Lieferung nach Berlin|Weiter zu WhatsApp|Per E-Mail senden|Hallo! Ich hätte gerne ein Angebot.|Alle|Fahrzeuge|Arbeitskleidung|Druck|Web',
+'Ihre Marke|in Bewegung.|Jede Fahrt macht Sie sichtbar. Wir passen die Gestaltung an Ihr Fahrzeug an, vom einzelnen Transporter bis zur ganzen Flotte.',
+'Ein Team.|Ein Auftritt.|Vom T-Shirt bis zur Arbeitsjacke macht Ihr Logo das Team schon beim ersten Treffen erkennbar.',
+'Bis ins Detail|gedruckt.|Visitenkarten, Mappen und Werbeartikel, die Ihre Kunden nach dem Gespräch mitnehmen.',
+'Fahrzeugbeschriftung|Arbeitskleidung|Werbeartikel|Logo und Markenauftritt|Gerüstbanner|Webdesign',
+'Wie starten wir?|Schicken Sie uns per WhatsApp oder E-Mail Ihre Wünsche, Menge und Termin.|Sehe ich den Entwurf vorab?|Ja. Sie erhalten Entwurf und Angebot. Vor der Produktion passen wir das Design nach Ihren Wünschen an.|Liefern Sie europaweit?|Ja, mit DHL. Nennen Sie uns Ort und Land, damit wir Kosten und Lieferzeit bestätigen können.'],
+it:[
+'Progetti|Servizi|Studio|Contatti|Grafica e stampa|Chiedi un preventivo|Vedi i lavori|aziende in Europa|Progetti selezionati|Tutti i lavori|Cosa ti serve?|Seleziona i servizi da includere nella tua richiesta.|Catalogo|15+ anni di esperienza.|Studiamo il tuo logo in ogni formato, dal biglietto da visita che tieni in mano allo striscione visibile dall’altro lato della strada.|Iniziamo insieme?|Inizia un progetto|Proposta di design · Le immagini iniziali sono illustrative.|Progetto simile|Scegli i servizi e controlla il messaggio prima di inviarlo.|Dettagli del progetto|Ad esempio due furgoni bianchi, logo esistente, consegna a Milano|Apri WhatsApp|Invia via email|Buongiorno! Vorrei un preventivo.|Tutti|Veicoli|Abbigliamento|Stampa|Web',
+'Il tuo brand|in movimento.|Fai conoscere la tua azienda a ogni viaggio. Adattiamo la grafica al singolo furgone o a tutta la flotta.',
+'Una squadra,|una firma.|Dalla maglietta alla giacca da lavoro, il tuo logo rende la squadra riconoscibile al primo incontro.',
+'Ogni dettaglio|prende forma.|Biglietti da visita, cartelle e articoli promozionali che i clienti portano con sé.',
+'Grafica per veicoli|Abbigliamento da lavoro|Articoli promozionali|Logo e identità visiva|Striscioni per ponteggi|Web design',
+'Come iniziamo?|Scrivici su WhatsApp o via email indicando progetto, quantità e scadenza.|Posso vedere il progetto prima della stampa?|Sì. Ricevi la proposta con il preventivo e concordiamo le modifiche prima della produzione.|Spedite in Europa?|Sì, con DHL. Segnalaci città e paese per confermare tempi e costi.'],
+fr:[
+'Réalisations|Services|Studio|Contact|Graphisme et impression|Demander un devis|Nos réalisations|entreprises en Europe|Projets choisis|Tout le portfolio|Quels sont vos besoins ?|Sélectionnez vos services pour les réunir dans une seule demande.|Catalogue|Plus de 15 ans de métier.|Nous étudions votre logo à chaque échelle, de la carte de visite que vous tenez en main à la bâche visible depuis le trottoir d’en face.|On commence ?|Lancer un projet|Proposition de design · Visuels d’accueil illustratifs.|Projet similaire|Sélectionnez les services et relisez le message avant l’envoi.|Détails du projet|Par exemple, deux fourgons blancs, logo existant, livraison à Paris|Ouvrir WhatsApp|Envoyer par e-mail|Bonjour ! Je souhaite obtenir un devis.|Tout|Véhicules|Vêtements|Impression|Web',
+'Votre marque|en mouvement.|Chaque trajet fait connaître votre entreprise. Nous adaptons le graphisme à votre fourgon ou à toute votre flotte.',
+'Une équipe,|une identité.|Du t-shirt à la veste de travail, votre logo permet de reconnaître votre équipe dès le premier contact.',
+'Votre identité|sur papier.|Cartes de visite, chemises et objets publicitaires que vos clients emportent après le rendez-vous.',
+'Marquage de véhicules|Vêtements de travail|Objets publicitaires|Logo et identité visuelle|Bâches de chantier|Création de sites',
+'Par où commencer ?|Envoyez vos besoins, quantités et délais par WhatsApp ou e-mail.|Puis-je voir la maquette ?|Oui. Nous vous envoyons une maquette et un devis et intégrons vos remarques avant la production.|Livrez-vous en Europe ?|Oui, via DHL. Indiquez votre ville et votre pays pour confirmer les coûts et délais.'],
+nl:[
+'Projecten|Diensten|Studio|Contact|Grafisch ontwerp en drukwerk|Offerte aanvragen|Bekijk ons werk|bedrijven in Europa|Uitgelichte projecten|Volledig portfolio|Wat hebt u nodig?|Kies de diensten die u in één offerte wilt combineren.|Catalogus|15+ jaar ervaring.|We bekijken uw logo op elke schaal, van een visitekaartje in uw hand tot een doek aan de overkant van de straat.|Samen aan de slag?|Start een project|Ontwerpvoorstel · De openingsbeelden zijn concepten.|Vergelijkbaar project|Kies uw diensten en controleer uw bericht voor verzending.|Projectdetails|Bijvoorbeeld twee witte bestelwagens, bestaand logo, levering in Amsterdam|Open WhatsApp|Per e-mail versturen|Hallo! Ik ontvang graag een offerte.|Alles|Voertuigen|Werkkleding|Drukwerk|Web',
+'Uw merk|in beweging.|Elke rit maakt uw bedrijf zichtbaar. We stemmen het ontwerp af op uw bestelwagen of het hele wagenpark.',
+'Eén team.|Eén stijl.|Van T-shirt tot werkjas, uw logo maakt het team bij de eerste ontmoeting herkenbaar.',
+'Elk detail|op papier.|Visitekaartjes, mappen en promotieartikelen die klanten na het gesprek meenemen.',
+'Voertuigbelettering|Werkkleding|Promotieartikelen|Logo en huisstijl|Steigerdoeken|Webdesign',
+'Hoe beginnen we?|Stuur uw wensen, aantallen en deadline per WhatsApp of e-mail.|Zie ik het ontwerp vooraf?|Ja. U ontvangt een ontwerp en offerte en we verwerken uw feedback vóór de productie.|Levert u in Europa?|Ja, met DHL. Geef uw stad en land door om de kosten en levertijd te bevestigen.'],
+es:[
+'Proyectos|Servicios|Estudio|Contacto|Diseño gráfico e impresión|Pedir presupuesto|Ver proyectos|empresas en Europa|Proyectos destacados|Ver todo el portafolio|¿Qué necesitas?|Elige los servicios que quieres incluir en tu solicitud.|Catálogo|Más de 15 años de experiencia.|Estudiamos tu logotipo a cualquier escala, desde la tarjeta que tienes en la mano hasta la lona que ves desde la otra acera.|¿Empezamos?|Iniciar proyecto|Propuesta de diseño · Imágenes de portada ilustrativas.|Pedir algo similar|Selecciona los servicios y revisa el mensaje antes de enviarlo.|Detalles del proyecto|Por ejemplo, dos furgonetas blancas, logotipo existente, entrega en Madrid|Abrir WhatsApp|Enviar por correo|¡Hola! Me gustaría pedir un presupuesto.|Todo|Vehículos|Ropa laboral|Impresión|Web',
+'Tu marca|en movimiento.|Cada viaje da visibilidad a tu empresa. Adaptamos el diseño a una furgoneta o a toda tu flota.',
+'Un equipo.|Una identidad.|Desde camisetas hasta chaquetas de trabajo, tu logotipo permite reconocer a tu equipo desde el primer encuentro.',
+'Cada detalle|en papel.|Tarjetas, carpetas y artículos promocionales que tus clientes se llevan después de la reunión.',
+'Rotulación de vehículos|Ropa laboral|Artículos promocionales|Logotipo e identidad visual|Lonas para andamios|Diseño web',
+'¿Cómo empezamos?|Escríbenos por WhatsApp o correo con tu idea, cantidad y fecha límite.|¿Puedo revisar el diseño?|Sí. Te enviamos una propuesta y un presupuesto y ajustamos el diseño antes de producirlo.|¿Enviáis a Europa?|Sí, con DHL. Indica tu ciudad y país para confirmar el precio y plazo de entrega.']};
+

@@ -1,65 +1,49 @@
 <!doctype html>
-<html lang="sq">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dizajne Kreative për Biznese | Print &amp; Creative Zone</title>
-<meta name="robots" content="noindex,nofollow">
-<meta name="description" content="Print &amp; Creative Zone — dizajn grafik, veshje pune, reklama për automjete, banerë për skele, web dizajn dhe produkte promocionale.">
-<link rel="icon" href="pcz-favicon.jpg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="mobile.css"></head>
-<body>
-<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
-<symbol id="wh" viewBox="0 0 24 24"><path d="M3.7 17.4A10 10 0 1 1 7 20.6L2 22Z"/><path fill="currentColor" stroke="none" d="M8.1 6.5q-2 1.8-.6 4.6c1.3 3 6.3 7.4 9.2 5.8 1.1-.6 1.7-2.3 1-2.6l-2.6-1.2q-.6-.3-1 .3l-1 1c-1.7-.7-3-2-3.6-3.4l1.2-1.4c.3-.4-.8-3-1.2-3.2q-.8-.3-1.4.1"/></symbol>
-<symbol id="mailIcon" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M3 6l9 7 9-7"/></symbol>
-<symbol id="phone" viewBox="0 0 24 24"><path d="M5 3h3l2 5-2.6 2.7q2.3 4 5.9 5.9L16 14l5 2v3a2.5 2.5 0 0 1-3 2C10 20 4 14 3 6a2.5 2.5 0 0 1 2-3z"/></symbol>
+<html lang="sq"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101010"><meta name="robots" content="noindex,nofollow">
+<title>Print &amp; Creative Zone | Dizajn grafik dhe printim</title>
+<meta name="description" content="Nga logoja te automjetet dhe veshjet e ekipit. Zbuloni punët e Print &amp; Creative Zone dhe kërkoni ofertën tuaj.">
+<link rel="icon" href="pcz-favicon.jpg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="mobile.css">
+</head><body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<symbol id="wa" viewBox="0 0 24 24"><path d="M3.7 17.4A10 10 0 1 1 7 20.6L2 22Z"/><path fill="currentColor" stroke="none" d="M8.1 6.5q-2 1.8-.6 4.6c1.3 3 6.3 7.4 9.2 5.8 1.1-.6 1.7-2.3 1-2.6l-2.6-1.2q-.6-.3-1 .3l-1 1c-1.7-.7-3-2-3.6-3.4l1.2-1.4c.3-.4-.8-3-1.2-3.2q-.8-.3-1.4.1"/></symbol>
+<symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20"/></symbol>
+<symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+<symbol id="bubble" viewBox="0 0 24 24"><path d="M6 19.5 2 22l1.1-5a10 10 0 1 1 2.9 2.5zM7 10h10M7 14h6"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></symbol>
 </svg>
-<div id="home" class="wrap utility">
-<a href="mailto:info@printcreativezone.com"><svg><use href="#mailIcon"/></svg>info@printcreativezone.com</a>
-<a class="telephone" href="tel:+38345300304"><svg><use href="#phone"/></svg>+383 45 300 304</a>
-<div class="langs"><span data-k="choose"></span>
-<button data-l="sq" title="Shqip"><img src="brand2.png" alt="Shqip"></button>
-<button data-l="de" title="Deutsch"><img src="brand4.png" alt="Deutsch"></button>
-<button data-l="en" title="English"><img src="brand3.png" alt="English"></button>
-<a href="https://nl.printcreativezone.com/" title="Nederlands"><img src="brand5.png" alt="Nederlands"></a>
-<a href="https://fr.printcreativezone.com/" title="Français"><img src="brand6.png" alt="Français"></a>
-<a href="https://it.printcreativezone.com/" title="Italiano"><img src="brand7.png" alt="Italiano"></a>
-<a href="https://es.printcreativezone.com/" title="Español"><img src="brand8.png" alt="Español"></a>
+<div class="stage" id="home">
+<header class="wrap"><a href="#home" class="logo"><img src="pcz-logo.png" alt="Print &amp; Creative Zone"></a>
+<nav id="nav"><a href="#work" data-t="work"></a><a href="#services" data-t="services"></a><a href="#studio" data-t="studio"></a><a href="#contact" data-t="contact"></a></nav>
+<div class="tools"><label class="language"><svg><use href="#globe"/></svg><select id="lang" aria-label="Language"><option value="sq">SQ</option><option value="en">EN</option><option value="de">DE</option><option value="it">IT</option><option value="fr">FR</option><option value="nl">NL</option><option value="es">ES</option></select></label>
+<a class="contactBtn" href="https://wa.me/38349330042" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a>
+<button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu"><i></i><i></i></button></div></header>
+<section class="wrap hero">
+<div class="visual" id="visual"><img src="drive.webp" alt="" class="current" fetchpriority="high"><img src="wear.webp" alt=""><img src="press.webp" alt=""></div>
+<div class="headline"><div class="kicker" data-t="eyebrow"></div>
+<div aria-live="polite" id="slogan"><h1><span id="first"></span><em id="second"></em></h1><p id="desc"></p></div>
+<div class="actions"><button class="primary" id="heroQuote" data-t="quote"></button><a href="#work" class="secondary"><svg><use href="#grid"/></svg><span data-t="see"></span></a></div>
 </div>
+</section>
+<div class="wrap switches" id="switches"><button aria-pressed="true" data-slide="0"><img alt="" src="drive.webp"><span></span></button><button aria-pressed="false" data-slide="1"><img alt="" src="wear.webp"><span></span></button><button aria-pressed="false" data-slide="2"><img alt="" src="press.webp"><span></span></button></div>
 </div>
-<header><div class="wrap mast">
-<a class="logo" href="#home"><img src="pcz-logo.png" alt="Print &amp; Creative Zone"></a>
-<nav id="nav"><a href="#home" data-k="home"></a><a href="https://printcreativezone.com/rreth-nesh/" data-k="about"></a><a href="#services" data-k="services"></a><a href="#projects" data-k="work"></a><a href="#clients" data-k="customers"></a><a href="https://printcreativezone.com/katalogu/" data-k="catalogue"></a><a href="#contact" data-k="contact"></a></nav>
-<button id="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false"><i></i><i></i><i></i></button>
-</div></header>
 <main>
-<section class="hero">
-<img class="heroPhoto" src="studio.webp" alt="Print &amp; Creative Zone" fetchpriority="high">
-<div class="wrap intro"><div class="copy">
-<div class="micro">Print &amp; Creative Zone</div>
-<h1><span data-k="line"></span> <span data-k="second"></span><br><em data-k="em"></em></h1>
-<p data-k="intro"></p>
-<div class="actions"><button class="pill yellow" data-start><svg><use href="#wh"/></svg><span data-k="quote"></span></button><a class="pill outline" href="#projects" data-k="view"></a></div>
-</div></div>
-</section>
-<section class="proof"><div class="wrap numbers">
-<div><b>15+</b><span data-k="years"></span></div>
-<div><b>200+</b><span data-k="clients"></span></div>
-<div><svg viewBox="0 0 80 46" aria-hidden="true"><g stroke-width="3"><path d="M13 10l2-6h37l-7 30H28m-13 0H8l2-7m40-16h14l9 12-2 11h-5m-14 0h-7M57 12l-2 11h17M3 17h28M0 23h21"/><circle cx="21.5" cy="35" r="6.5"/><circle cx="59" cy="35" r="6.5"/></g></svg><span data-k="deliver"></span></div>
-</div></section>
-<section id="clients" class="wrap clients"><h2 data-k="customers"></h2><div>
-<img src="cz9.jpg" alt="Adriani"><img src="cz10.jpg" alt="Reci GmbH"><img src="cz11.jpg" alt="Xhafa"><img src="cz12.jpg" alt="Alpha Solar Systems"><img src="cz14.jpg" alt="Select Échafaudages"><img src="cz17.jpg" alt="Xani Bau">
-</div></section>
-<section id="projects" class="wrap block">
-<div class="sectionTop"><div><div class="micro" data-k="concept"></div><h2 data-k="workTitle"></h2></div><a class="lineLink" href="https://printcreativezone.com/punet-tona/" target="_blank" rel="noopener" data-k="actual"></a></div>
-<div id="showcase"></div>
-</section>
-<section class="black" id="services"><div class="wrap block cols"><div><div class="micro" data-k="services"></div><h2 data-k="serviceTitle"></h2><a href="https://printcreativezone.com/katalogu/" target="_blank" rel="noopener" class="lineLink" data-k="catalog"></a></div><div id="list"></div></div></section>
-<section id="process" class="wrap block"><div class="micro" data-k="process"></div><h2 data-k="path"></h2><div id="steps"></div></section>
-<footer id="contact"><div class="wrap"><div class="end"><a href="#home" class="logo"><img src="pcz-logo.png" loading="lazy" alt="Print &amp; Creative Zone"></a><button class="pill yellow" data-start><svg><use href="#wh"/></svg><span data-k="quote"></span></button></div>
-<div class="contacts"><a href="mailto:info@printcreativezone.com">info@printcreativezone.com</a><a href="tel:+38349330042">+383 49 330 042</a><a href="tel:+38345300304">+383 45 300 304</a><a href="https://goo.gl/maps/HLBVabAQ5pQUTwBB8" target="_blank" rel="noopener">Bashkim Fehmiu, Prishtina 10000</a><a href="https://www.instagram.com/printandcreativezone/" target="_blank" rel="noopener">Instagram</a></div>
-<div class="fine"><span>© Print &amp; Creative Zone</span><span data-k="note"></span></div></div></footer></main>
-<dialog id="brief" aria-labelledby="headline"><button class="close" aria-label="Close">×</button><div class="micro">Print &amp; Creative Zone</div><h2 id="headline" data-k="quote"></h2><p data-k="pick"></p><div id="options"></div>
-<label for="notes" data-k="detail"></label><textarea id="notes" maxlength="480" rows="3"></textarea>
-<div class="draft"><strong data-k="message"></strong><p id="preview"></p></div>
-<a id="send" class="pill yellow" target="_blank" rel="noopener"><svg><use href="#wh"/></svg><span data-k="send"></span></a><a id="mail" class="lineLink" data-k="email"></a>
-</dialog>
-<dialog id="viewer" aria-labelledby="piece"><button class="close" aria-label="Close">×</button><img id="large" alt=""><div class="viewFoot"><div><div class="micro" data-k="concept"></div><h3 id="piece"></h3></div><button id="want" class="pill yellow" data-k="similar"></button></div></dialog>
-<script src="studio.js"></script></body></html>
+<div class="clients"><div class="wrap trust"><div><strong>200+</strong><span data-t="trust"></span></div><div class="logos"><img src="cz10.jpg" alt="Reci"><img src="cz12.jpg" alt="Alpha Solar Systems"><img src="cz9.jpg" alt="Adriani"><img src="cz11.jpg" alt="Xhafa"><img src="cz14.jpg" alt="Select"></div></div></div>
+<section id="work" class="wrap section"><div class="kicker" data-t="portfolio"></div>
+<div class="heading"><h2 data-t="work"></h2><div class="filters" id="filters"></div></div>
+<div id="projects"></div><div class="center"><a class="textLink" href="https://printcreativezone.com/punet-tona/" target="_blank" rel="noopener" data-t="full"></a></div></section>
+<section id="services"><div class="wrap section grid"><div class="side"><div class="kicker" data-t="services"></div><h2 data-t="choose"></h2><p data-t="chooseText"></p>
+<div class="actions"><button class="primary" data-quote><span data-t="quote"></span><b data-count hidden></b></button><a href="https://printcreativezone.com/katalogu/" target="_blank" rel="noopener" class="textLink" data-t="catalog"></a></div></div>
+<div class="choices" id="choices"></div></div></section>
+<section id="studio" class="wrap section grid"><div class="studioPic"><img loading="lazy" src="studio.webp" alt="Print &amp; Creative Zone"></div><div><div class="kicker" data-t="studio"></div><h2 data-t="years"></h2><p data-t="about"></p><div id="qa"></div></div></section>
+<section class="yellow"><div class="wrap closing"><h2 data-t="closing"></h2><button class="primary" data-quote><svg><use href="#bubble"/></svg><span data-t="start"></span></button></div></section>
+</main>
+<footer id="contact"><div class="wrap"><div class="foot"><div><a class="logo" href="#home"><img src="pcz-logo.png" alt="Print &amp; Creative Zone"></a></div>
+<div><strong data-t="contact"></strong><a href="mailto:info@printcreativezone.com">info@printcreativezone.com</a><a href="tel:+38349330042">+383 49 330 042</a><a href="tel:+38345300304">+383 45 300 304</a></div>
+<div><strong>Prishtinë</strong><a href="https://goo.gl/maps/HLBVabAQ5pQUTwBB8" target="_blank" rel="noopener">Bashkim Fehmiu, 10000</a><a href="https://www.instagram.com/printandcreativezone/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/38349330042" target="_blank" rel="noopener">WhatsApp</a></div></div>
+<div class="fine"><span>© Print &amp; Creative Zone</span><span data-t="note"></span></div></div></footer>
+<dialog id="viewer" aria-labelledby="piece"><button class="close" aria-label="Close">×</button><img id="large" alt=""><div class="caption"><div><div class="kicker" data-t="portfolio"></div><h3 id="piece"></h3></div><button class="primary" id="like" data-t="similar"></button></div></dialog>
+<dialog id="brief" aria-labelledby="title"><button class="close" aria-label="Close">×</button><div class="kicker">Print &amp; Creative Zone</div><h2 id="title" data-t="quote"></h2><p data-t="pick"></p><div id="picks"></div><label for="notes" data-t="details"></label><textarea id="notes" maxlength="500" rows="3"></textarea>
+<div id="preview"></div><a id="send" class="primary" target="_blank" rel="noopener"><svg><use href="#wa"/></svg><span data-t="send"></span></a><a id="email" class="textLink" data-t="email"></a></dialog>
+<script src="studio.js"></script><script src="app.js"></script></body></html>
